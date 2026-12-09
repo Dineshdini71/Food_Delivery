@@ -6,6 +6,8 @@ from db import restaurant_details, menuItems
 app = FastAPI()
 customer_details = []
 cart_details = []
+
+
 class customer_registration(BaseModel):
     cus_id: int = 0
     cus_name: str = Field(min_length=1, max_length=50)
